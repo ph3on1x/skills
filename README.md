@@ -1,10 +1,10 @@
 # skills
 
-[![skills.sh](https://skills.sh/b/ph3on1x/skills)](https://skills.sh/ph3on1x/skills)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-Dennis Nasarov's collection of cross-agent [Agent Skills](https://agentskills.io).
-Each skill is a self-contained folder of instructions that any compatible agent
-(Claude Code, Cursor, Codex, OpenCode, …) loads on demand. Install them with
+My collection of cross-agent [Agent Skills](https://agentskills.io). Each skill
+is a self-contained folder of instructions that any compatible agent (Claude
+Code, Cursor, Codex, OpenCode, …) loads on demand. Install them with
 `npx skills` or as a Claude Code plugin marketplace.
 
 ## Skills
@@ -62,4 +62,4 @@ installing it — only run skills from sources you trust.
 
 ## License
 
-[MIT](LICENSE) © 2026 Dennis Nasarov
+[MIT](LICENSE) © 2026
