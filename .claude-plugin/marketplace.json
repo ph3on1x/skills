@@ -1,0 +1,17 @@
+{
+  "name": "ph3on1x-skills",
+  "owner": {
+    "name": "Dennis Nasarov",
+    "url": "https://github.com/ph3on1x"
+  },
+  "description": "Dennis Nasarov's collection of cross-agent skills.",
+  "plugins": [
+    {
+      "name": "refine-prompt",
+      "source": "./skills/refine-prompt",
+      "description": "Interview-style prompt refiner: picks a prompt-engineering framework, fills gaps via questions, assembles a structured prompt, then runs it.",
+      "version": "0.1.0",
+      "author": { "name": "Dennis Nasarov" }
+    }
+  ]
+}
