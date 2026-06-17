@@ -1,6 +1,9 @@
 # skills
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Claude Code](https://img.shields.io/badge/Claude_Code-plugin-d97757)](#as-a-claude-code-plugin)
+[![Agent Skills](https://img.shields.io/badge/Agent_Skills-cross--agent-2ea44f)](https://agentskills.io)
+[![Install](https://img.shields.io/badge/install-npx_skills-2088ff)](#with-npx-skills-any-agent)
 
 My collection of cross-agent [Agent Skills](https://agentskills.io). Each skill
 is a self-contained folder of instructions that any compatible agent (Claude
